@@ -2,11 +2,13 @@
 name: tidyall
 on: [push, pull_request]
 
-permissions:
-  contents: read
+permissions: {}
+
 jobs:
   tidyall:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     container:
       image: registry.opensuse.org/devel/openqa/containers/os-autoinst_dev
     steps:

@@ -2,11 +2,14 @@
 name: isotovideo - github action example
 # yamllint disable-line rule:truthy
 on: [push, pull_request]
-permissions:
-  contents: read
+
+permissions: {}
+
 jobs:
   test:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     container:
       image: "registry.opensuse.org/devel/openqa/containers/isotovideo:qemu-x86-jq"
     steps:
