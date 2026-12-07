@@ -8,8 +8,8 @@ on:
       # we must not fix commit messages when they already reached main
       - '!main'
 
-permissions:
-  contents: read
+permissions: {}
+
 jobs:
   check-commit-message:
     secrets:
